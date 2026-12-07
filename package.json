@@ -2,6 +2,7 @@
   "name": "d2l-fetch-simple-cache",
   "description": "Provides a middleware function for caching fetch responses for the same url+auth combination",
   "type": "module",
+  "repository": "https://github.com/Brightspace/d2l-fetch-simple-cache.git",
   "main": "src/index.js",
   "author": "D2L Corporation",
   "license": "Apache-2.0",
